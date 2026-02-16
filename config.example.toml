@@ -1,0 +1,15 @@
+[scraper]
+output_dir = "./output"
+request_delay = 1.5        # seconds between requests
+max_tweets = 3200           # per user, X API hard limit
+
+# Add one or more accounts. Use throwaway accounts only.
+# To get cookies: log in to X in your browser, open DevTools > Application > Cookies,
+# and copy the values of `ct0` and `auth_token`.
+
+[[accounts]]
+username = "your_account"
+cookies = "ct0=YOUR_CT0_VALUE; auth_token=YOUR_AUTH_TOKEN_VALUE"
+
+# Optional: per-account proxy
+# proxy = "http://user:pass@host:port"
